@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/robotmem-robotmem-badge.png)](https://mseep.ai/app/robotmem-robotmem)
+
 [中文版](README_zh.md)
 
 # robotmem — Let Robots Learn from Experience
